@@ -43,33 +43,33 @@ THE STANDARDS, THE SPECIFICATIONS, THE MEASUREMENT GUIDELINES, AND ANY OTHER MAT
 
 ## Table of Contents 
 
-- Glossary
-- Table of Contents
-- Overview
-- Scope
-- Architecture
-  - Roles
-  - Logging
-      - Sender Log Data Requirements
-      - Receiver Log Data Requirements
-  - Data Collection, Preparation and Submission
-      - Data Collection
-         - General Configuration Information
-            - Data Normalization
-            - Data Validation
-            - Data Transformation Process
-            - Data Aggregation Process
-         - Data Collection Process
-            - Output Record Format
-         - Data Submission
-  - Common Operator Processing, Provisioning and Reporting
-      - ETL Cycle
-      - Final Join Cycle
-         - Event Level Record Join
-         - Aggregate Level Record Join
-         - Event To Aggregate Conversion
-      - Results Provisioning
-      - Reults Reporting
+- [Glossary](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#glossary)
+- [Table of Contents](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#table-of-contents)
+- [Overview](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#overview)
+- [Scope](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#scope)
+- [Architecture](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#architecture)
+  - [Roles](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#roles)
+  - [Logging](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#logging)
+      - [Sender Log Data Requirements](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#sender-log-data-requirements)
+      - [Receiver Log Data Requirements](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#receiver-log-data-requirements)
+  - [Data Collection, Preparation and Submission](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#data-collection-preparation-and-submission)
+      - [Data Collection](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#data-collection)
+         - [General Configuration Information](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#general-configuration-information)
+            - [Data Normalization](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#data-normalization)
+            - [Data Validation](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#data-validation)
+            - [Data Transformation Process](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#data-transformation-process)
+            - [Data Aggregation Process](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#data-aggregation-process)
+         - [Data Collection Process](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#data-collection-process)
+            - [Output Record Format](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#output-record-format)
+         - [Data Submission](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#data-submission)
+  - [Common Operator Processing, Provisioning and Reporting](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#common-operator-processing-provisioning-and-reporting)
+      - [ETL Cycle](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#etl-cycle)
+      - [Final Join Cycle](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#final-join-cycle)
+         - [Event Level Record Join](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#event-level-record-join)
+         - [Aggregate Level Record Join](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#aggregate-level-record-join)
+         - [Event To Aggregate Conversion](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#event-to-aggregate-conversion)
+      - [Results Provisioning](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#results-provisioning)
+      - [Results Reporting](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#results-reporting)
 
 ## Overview 
 
@@ -83,7 +83,7 @@ The general intent of the platform is to encourage responsible use of identifier
 
 Although support for monitoring signals that accompany user identifiers specifically is a critical focus of the platform, increasing requirements for respecting more general user preferences to opt-out of any targeted advertising, such as the Global Privacy Control, suggested the focus of the platform should be extended to include all ad-related user-preference signaling. 
 
-### Scope 
+## Scope 
 
 The platform is intended to support monitoring of any ad-related sharing of user data through periodic collection of samples. These samples are explicitly designed to not contain any user data other than the preference signals. User data includes any data which may inform decisions affecting the user and over which the user could be provided an opportunity to exercise control. Ad-related sharing includes any transactions with partners or providers related to, or resulting from, the delivery of advertising. Samples are intended to provide a representative view of how preference signals are employed within the ecosystem while minimizing resource demands. Any set of data generated from ad-related events which includes the fields required by this platform is considered to be covered by the platform. 
 
@@ -105,8 +105,8 @@ The Common Operator coordinates the gathering of data from participants, the pro
 
 The accountability platform defines a cycle consisting of six phases: 
 
-1.	Logging - Responsibility of ecosystem participants 
-2.	Data collection - Responsibility of ecosystem participants and Common Operator 
+1.	[Logging](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#logging) - Responsibility of ecosystem participants 
+2.	[Data collection](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/main/Accountability%20Platform.md#data-collection) - Responsibility of ecosystem participants and Common Operator 
 3.	Post-collection preparation - Responsibility of ecosystem participants and Common Operator 
 4.	Submission - Responsibility of ecosystem participants and Common Operator 
 5.	Processing - Responsibility of Common Operator 
@@ -120,7 +120,7 @@ During the logging phase, ecosystem participants record information about value-
 
 ![](https://github.com/InteractiveAdvertisingBureau/Accountability-Platform/blob/973b36c6b4d98e5d6c75bb6d5461e6c2adafc738/assets/Platform%20Logging.png)
 
-### Sender Log Data Requirements 
+#### Sender Log Data Requirements 
 
 For all covered transactions, Senders will log the following: 
 
@@ -130,7 +130,7 @@ For all covered transactions, Senders will log the following:
 - Transaction ID which is a UUID that uniquely identifies the single transaction. 
 - Any user preference signal provided to the Receiver. 
 
-### Receiver Log Data Requirements 
+#### Receiver Log Data Requirements 
 
 For all covered transactions, Receivers will log the following: 
 
@@ -145,7 +145,7 @@ The Common Operator will periodically initiate a data collection cycle by postin
 
 Posted requests will include parameters describing the data to be submitted and other aspects of the submission process as described in Data Collection Request. When a request is received, participants will be expected to gather the data requested, prepare it so it is normalized, mutated and formatted properly and deliver it in an appropriate form to a designated location by a provided submission deadline. 
 
-#### Data Collection 
+### Data Collection 
 
 In the first part of the process, a sample of log data is gathered by participants based on parameters supplied by the Common Operator. 
 
@@ -192,7 +192,7 @@ The aggregation ruleset will define an aggregation key and associated counts or 
 
 It is assumed that different jurisdictions may have different aggregation requirements, so each aggregation rulesets will have a unique identifier. In addition, each will be versioned, with the version being incremented when material changes are made to them. The Common Operator will maintain all historical aggregation ruleset versions for each identified aggregation. 
 
-#### Data Collection Request 
+### Data Collection Request 
 
 The Common Operator will initiate data gathering by posting a read-only JSON file containing parameters for the submission to a well-known location. The JSON file will include the following information: 
 
@@ -226,7 +226,7 @@ In order to support these requirements, the Common Operator will include a Match
 
 To use the Match Value for Sample, participants pass the chain IDs in logged records into a common hashing function which outputs an integer value. They then compare the low-order bits of the function output with the Match Value for Sample and where they match, the record is included in the sample. Using this means of identifying the sample ensures that Senders and Receivers are including the same subsets of records in their submissions without knowing ahead of time what records will be included. It also provides the Common Operator a rough means of controlling the sample size by adjusting the Match Value for Sample: a Match Value for Sample of “1” returns 10x more records than match value of “10”, which returns 10x more records than a match value of “100”, etc. 
 
-### *Controlling Sample Size*
+#### *Controlling Sample Size*
 
 There are three means by which the sample size can be adjusted to keep the overall data set size manageable. The first two are the size of the Period Window in seconds and the magnitude of the Match Value for Sample. Increasing the former will increase the number of records in the sample for a given Match Value for Sample and increasing the latter will decrease the number of records for a given Period Window. 
 
@@ -236,7 +236,7 @@ A third limit is provided by the Maximum Records request parameter which indicat
 
 When participants retrieve a new data collection request, they execute a query which selects all log entries where the transaction time is greater than or equal to Period Start and less than or equal to Period Start + Period Window and where the low order bits of the hash of the chain ID match the Match Value for Sample, orders them by chain ID and outputs the top Maximum Records. 
 
-### Output Record Format 
+#### Output Record Format 
 
 The following will be output for each record in the query result. For event-level submissions, this will be the format of records provided to the common operator, for aggregate submissions it will be the input record format. 
 
@@ -304,6 +304,7 @@ Event level records will be joined by matching senderId, receiverId and transact
 For each pair of matched records, the following will be output: 
 
 |Field Name |	Description |	Type |
+|---|---|---|
 |`requestId` |	Request identifier from the data collection request provided by the Common Operator. Included so records can be tied back to the original request for which they were submitted. |	STRING |
 |`senderOperatorId`|	Common operator identifier from the data collection request provided by the Common Operator to the Sender. Included so records can be tied to the operator the Sender submitted data to. |	STRING |
 |`receiverOperatorId`|	Common Operator identifier from the data collection request provided by the Common Operator to the Receiver. Included so records can be tied to the operator the Receiver submitted data to. |	STRING |
