@@ -2,8 +2,6 @@
 
 # Accountability Platform 
 
-## In Progress
-
 The Accountability Platform is a specifciation designed to foster transparency and trust in the digital advertising ecosystem. As digital advertising continues to evolve, the need for robust mechanisms to validate user preference signals has never been more critical. The Accountability Platform aims to provide a consistent framework that all industry participants can rely on to evaluate the integrity and completeness of these communications.
 
 ### About IAB Tech Lab  
